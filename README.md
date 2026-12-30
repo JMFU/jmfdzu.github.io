@@ -5,7 +5,7 @@ JMFU | Portafolio de Ciberseguridad
 
 Soy analista en ciberseguridad en CDMX, México. Me enfoco en temas de seguridad web, seguridad agéntica y análisis forense]. Aquí publico mis proyectos, artículos y laboratorios sobre seguridad informática.
 
-🌐 Sitio web: https://jmfdzu.github.io
+🌐 Sitio web: https://jmfdzu.com
 
 Contenido
 Proyectos
@@ -32,7 +32,7 @@ Contacto
 GitHub
 LinkedIn
 X
-Correo: [correo@ejemplo.com]
+Correo: [contacto@jmfdzu.com]
 Uso ético
 
 El contenido de este portafolio tiene fines educativos. Todas las pruebas se realizan en entornos propios o con autorización expresa.
